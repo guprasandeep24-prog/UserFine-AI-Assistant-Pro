@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI Test</title>
+</head>
+<body>
+
+<h2>Gemini Test</h2>
+
+<button onclick="send()">Test API</button>
+
+<pre id="result"></pre>
+
+<script>
+
+async function send(){
+
+    const result=document.getElementById("result");
+
+    result.innerHTML="Loading...";
+
+    try{
+
+        const response=await fetch("http://localhost:3000/api/chat",{
+
+            method:"POST",
+
+            headers:{
+                "Content-Type":"application/json"
+            },
+
+            body:JSON.stringify({
+                message:"Hello Gemini"
+            })
+
+        });
+
+        const data=await response.json();
+
+        result.innerHTML=JSON.stringify(data,null,2);
+
+    }
+    catch(error){
+
+        result.innerHTML=error.toString();
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>

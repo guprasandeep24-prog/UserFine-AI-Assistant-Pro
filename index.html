@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Assistant</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- ================= Sidebar ================= -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-robot"></i>
+
+            <span>AI Assistant</span>
+
+        </div>
+
+        <button class="new-chat" id="new-chat">
+
+            <i class="fa-solid fa-plus"></i>
+
+            New Chat
+
+        </button>
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+            type="text"
+            placeholder="Search chat...">
+
+        </div>
+
+        <div class="history-title">
+
+            Recent Chats
+
+        </div>
+
+        <ul class="history-list" id="history-list">
+
+            <li>
+
+                <i class="fa-regular fa-message"></i>
+
+                Website Design
+
+            </li>
+
+            <li>
+
+                <i class="fa-regular fa-message"></i>
+
+                WordPress Plugin
+
+            </li>
+
+            <li>
+
+                <i class="fa-regular fa-message"></i>
+
+                PHP Error
+
+            </li>
+
+            <li>
+
+                <i class="fa-regular fa-message"></i>
+
+                SEO Tools
+
+            </li>
+
+        </ul>
+
+        <div class="sidebar-bottom">
+
+            <button>
+
+                <i class="fa-solid fa-gear"></i>
+
+                Settings
+
+            </button>
+
+            <button>
+
+                <i class="fa-solid fa-circle-half-stroke"></i>
+
+                Dark Mode
+
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- ================= Main ================= -->
+
+    <main class="main">
+
+        <!-- Header -->
+
+        <header class="chat-header">
+
+            <div class="header-left">
+
+                <h2>AI Assistant</h2>
+
+                <span>Professional AI Chat</span>
+
+            </div>
+
+            <div class="header-right">
+
+                <button>
+
+                    <i class="fa-solid fa-bell"></i>
+
+                </button>
+
+                <button>
+
+                    <i class="fa-solid fa-user"></i>
+
+                </button>
+
+            </div>
+
+        </header>
+
+        <!-- Chat Area -->
+
+        <section class="chat-area" id="chat-area">
+
+            <div class="welcome">
+
+                <div class="robot">
+
+                    <i class="fa-solid fa-robot"></i>
+
+                </div>
+
+                <h1>Hello 👋</h1>
+
+                <p>
+
+                    Welcome to AI Assistant
+
+                </p>
+
+                <p>
+
+                    Ask me anything...
+
+                </p>
+
+            </div>
+
+            <div class="messages" id="messages">
+
+                <!-- AI Message -->
+
+                <div class="message ai">
+
+                    <div class="avatar">
+
+                        <i class="fa-solid fa-robot"></i>
+
+                    </div>
+
+                    <div class="bubble">
+
+                        Hello!
+
+                        How can I help you today?
+
+                        <div class="message-actions">
+
+                            <button>
+
+                                <i class="fa-regular fa-copy"></i>
+
+                            </button>
+
+                            <button>
+
+                                <i class="fa-regular fa-thumbs-up"></i>
+
+                            </button>
+
+                            <button>
+
+                                <i class="fa-regular fa-thumbs-down"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- User Message -->
+
+                <div class="message user">
+
+                    <div class="bubble">
+
+                        Create a Landing Page
+
+                    </div>
+
+                    <div class="avatar">
+
+                        <i class="fa-solid fa-user"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Typing -->
+
+        <div class="typing" id="typing">
+
+            <span></span>
+
+            <span></span>
+
+            <span></span>
+
+        </div>
+
+        <!-- Input -->
+
+        <footer class="chat-input">
+
+            <button id="upload-btn">
+
+                <i class="fa-solid fa-paperclip"></i>
+
+            </button>
+
+            <button id="image-btn">
+
+                <i class="fa-solid fa-image"></i>
+
+            </button>
+
+            <textarea
+            id="message-input"
+            placeholder="Ask anything..."
+            rows="1"></textarea>
+
+            <button id="voice-btn">
+
+                <i class="fa-solid fa-microphone"></i>
+
+            </button>
+
+            <button id="send-btn">
+
+                <i class="fa-solid fa-paper-plane"></i>
+
+            </button>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
